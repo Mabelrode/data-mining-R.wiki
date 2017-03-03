@@ -29,5 +29,5 @@ Um die 3D Modell-Daten der Monster, NPCs, Spielercharaktere, Ausrüstung zu nutz
 
 ### WOW Map Viewer  
 Um die 3D Modell-Daten der Welt inklusive Gebäude, Wege zu nutzen.   
-* [Google Code Archive für wowmqpviewer](https://code.google.com/archive/wowmapviewer/downloads)   
+* [Google Code Archive für wowmapviewer](https://code.google.com/archive/wowmapviewer/downloads)   
      
