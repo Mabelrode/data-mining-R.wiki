@@ -1,7 +1,7 @@
 # WOW Daten auswählen
 
 ## Dateitypen
-+ **MPQ**     
++ **[MPQ](https://github.com/Mabelrode/data-mining-R/wiki/MPQ-Dateien)**     
 Blizzard nutzt ein spezielles Dateiformat für den Game-Content und Patches. MPQ ist die Abkürzuung für Mike O'Brien PAQ. Es ist vergleichbar mit einer ZIP oder RAR Datei.    
 + **M2**      
 3D Modell-Daten der Monster, NPCs, Spielercharaktere, Ausrüstung    
