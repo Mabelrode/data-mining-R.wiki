@@ -1,4 +1,2 @@
-# MPQ Dateien  
-  
-## Sprache unspezifische Daten   
+# Sprache unspezifische Daten   
 
